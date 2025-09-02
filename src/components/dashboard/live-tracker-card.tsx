@@ -19,7 +19,7 @@ export function LiveTrackerCard() {
       <CardContent>
         <div className="relative aspect-video w-full overflow-hidden rounded-lg">
           <Image
-            src="https://picsum.photos/1200/675"
+            src="https://picsum.photos/seed/map/1200/675"
             alt="Map placeholder"
             fill
             className="object-cover"
