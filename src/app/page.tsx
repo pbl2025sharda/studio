@@ -6,6 +6,7 @@ import { SupportServicesCard } from "@/components/dashboard/support-services-car
 import { LiveTrackerCard } from "@/components/dashboard/live-tracker-card";
 import { AuthorityPanelCard } from "@/components/dashboard/authority-panel-card";
 import { VoiceSosWidget } from "@/components/voice-sos-widget";
+import { ProfileCard } from "@/components/dashboard/profile-card";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
             <AuthorityPanelCard />
           </div>
           <div className="flex flex-col gap-8">
+            <ProfileCard />
             <KnownContactsCard />
             <IncidentReportingCard />
             <SupportServicesCard />
