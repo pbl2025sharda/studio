@@ -17,16 +17,7 @@ export function LiveTrackerCard() {
         </CardTitle>
       </CardHeader>
       <CardContent>
-        <div className="relative aspect-video w-full overflow-hidden rounded-lg">
-          <Image
-            src="https://picsum.photos/seed/map/1200/675"
-            alt="Map placeholder"
-            fill
-            className="object-cover"
-            data-ai-hint="world map"
-          />
-          <div className="absolute inset-0 bg-black/20"></div>
-
+        <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-muted">
           {isSosActive && (
             <>
               {/* User Location */}
